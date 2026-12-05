@@ -1,0 +1,42 @@
+{
+ "updated": 1796468081,
+ "game": "forever",
+ "region": "eu",
+ "ruleset": "normal",
+ "houses": [
+  {
+   "slug": "alliance",
+   "id": 111,
+   "items": 7708,
+   "auctions": 253728,
+   "sources": {
+    "tsm": 1796465878,
+    "tsmRegion": 1796345538,
+    "blizzard": 1796468081
+   }
+  },
+  {
+   "slug": "horde",
+   "id": 114,
+   "items": 7698,
+   "auctions": 241138,
+   "sources": {
+    "tsm": 1796455064,
+    "tsmRegion": 1796345538,
+    "blizzard": 1796468081
+   }
+  },
+  {
+   "slug": "neutral",
+   "id": 117,
+   "items": 4725,
+   "auctions": 44399,
+   "sources": {
+    "tsm": null,
+    "tsmRegion": 1796345538,
+    "blizzard": 1796468081
+   }
+  }
+ ],
+ "errors": []
+}
