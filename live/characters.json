@@ -1,0 +1,661 @@
+{
+ "ts": 1797049196,
+ "characters": [
+  {
+   "id": "frennzy-earthshaker",
+   "name": "Frennzy",
+   "surname": "Earthshaker",
+   "faction": "horde",
+   "level": 40,
+   "cls": "Shaman",
+   "professions": {
+    "leatherworking": {
+     "rank": 250,
+     "max": 300
+    },
+    "skinning": {
+     "rank": 262,
+     "max": 300
+    },
+    "cooking": {
+     "rank": 35,
+     "max": 75
+    },
+    "fishing": {
+     "rank": 1,
+     "max": 75
+    }
+   },
+   "knownApi": {
+    "leatherworking": [
+     {
+      "id": 4419,
+      "n": "Deviate Scale Belt"
+     },
+     {
+      "id": 10756,
+      "n": "Cured Rugged Hide"
+     },
+     {
+      "id": 10759,
+      "n": "Wicked Leather Gauntlets"
+     },
+     {
+      "id": 12196,
+      "n": "Rugged Leather"
+     },
+     {
+      "id": 1353,
+      "n": "Handstitched Leather Boots"
+     },
+     {
+      "id": 1355,
+      "n": "Handstitched Leather Pants"
+     },
+     {
+      "id": 1356,
+      "n": "Light Armor Kit"
+     },
+     {
+      "id": 1362,
+      "n": "Embossed Leather Vest"
+     },
+     {
+      "id": 1367,
+      "n": "Medium Armor Kit"
+     },
+     {
+      "id": 1368,
+      "n": "Toughened Leather Armor"
+     },
+     {
+      "id": 1371,
+      "n": "Dark Leather Tunic"
+     },
+     {
+      "id": 5698,
+      "n": "Wild Leather Leggings"
+     },
+     {
+      "id": 1708,
+      "n": "Light Leather"
+     },
+     {
+      "id": 10757,
+      "n": "Rugged Armor Kit"
+     },
+     {
+      "id": 5695,
+      "n": "Wild Leather Boots"
+     },
+     {
+      "id": 2162,
+      "n": "Handstitched Leather Belt"
+     },
+     {
+      "id": 2164,
+      "n": "Embossed Leather Gloves"
+     },
+     {
+      "id": 5671,
+      "n": "Turtle Scale Gloves"
+     },
+     {
+      "id": 5672,
+      "n": "Turtle Scale Breastplate"
+     },
+     {
+      "id": 5677,
+      "n": "Wild Leather Shoulders"
+     },
+     {
+      "id": 5681,
+      "n": "Wild Leather Vest"
+     },
+     {
+      "id": 5685,
+      "n": "Nightscape Pants"
+     },
+     {
+      "id": 5687,
+      "n": "Turtle Scale Helm"
+     },
+     {
+      "id": 5691,
+      "n": "Nightscape Boots"
+     },
+     {
+      "id": 4987,
+      "n": "Handstitched Leather Cloak"
+     },
+     {
+      "id": 4988,
+      "n": "Handstitched Leather Bracers"
+     },
+     {
+      "id": 4992,
+      "n": "Light Leather Bracers"
+     },
+     {
+      "id": 4993,
+      "n": "Light Leather Pants"
+     },
+     {
+      "id": 4996,
+      "n": "Nimble Leather Gloves"
+     },
+     {
+      "id": 2177,
+      "n": "Hillman's Shoulders"
+     },
+     {
+      "id": 2185,
+      "n": "Green Leather Bracers"
+     },
+     {
+      "id": 2195,
+      "n": "Cured Light Hide"
+     },
+     {
+      "id": 2196,
+      "n": "Cured Medium Hide"
+     },
+     {
+      "id": 2197,
+      "n": "Cured Heavy Hide"
+     },
+     {
+      "id": 2199,
+      "n": "Heavy Armor Kit"
+     },
+     {
+      "id": 3343,
+      "n": "Kodo Hide Bag"
+     },
+     {
+      "id": 11756,
+      "n": "Medium Leather"
+     },
+     {
+      "id": 11757,
+      "n": "Heavy Leather"
+     },
+     {
+      "id": 11758,
+      "n": "Thick Leather"
+     },
+     {
+      "id": 5049,
+      "n": "Dusky Leather Leggings"
+     },
+     {
+      "id": 5666,
+      "n": "Cured Thick Hide"
+     },
+     {
+      "id": 5667,
+      "n": "Thick Armor Kit"
+     },
+     {
+      "id": 5669,
+      "n": "Nightscape Tunic"
+     },
+     {
+      "id": 5670,
+      "n": "Nightscape Headband"
+     },
+     {
+      "id": 5674,
+      "n": "Turtle Scale Bracers"
+     },
+     {
+      "id": 5682,
+      "n": "Wild Leather Helmet"
+     },
+     {
+      "id": 5699,
+      "n": "Wild Leather Cloak"
+     },
+     {
+      "id": 4156,
+      "n": "Handstitched Leather Vest"
+     },
+     {
+      "id": 4164,
+      "n": "Guardian Cloak"
+     },
+     {
+      "id": 4165,
+      "n": "Guardian Gloves"
+     },
+     {
+      "id": 52647,
+      "n": "Camp Tent"
+     },
+     {
+      "id": 55138,
+      "n": "Skirmisher's Leather Belt"
+     },
+     {
+      "id": 55145,
+      "n": "Totemic Leather Leggings"
+     },
+     {
+      "id": 55160,
+      "n": "Totemic Leather Tunic"
+     },
+     {
+      "id": 55168,
+      "n": "Defender's Leather Hood"
+     },
+     {
+      "id": 55204,
+      "n": "Moonglow Boots"
+     },
+     {
+      "id": 55205,
+      "n": "Murloc Scale Shoes"
+     }
+    ],
+    "skinning": [
+     {
+      "id": 5746,
+      "n": "Skinning"
+     },
+     {
+      "id": 52644,
+      "n": "Camp Chair"
+     }
+    ],
+    "cooking": [
+     {
+      "id": 1535,
+      "n": "Charred Wolf Meat"
+     },
+     {
+      "id": 1536,
+      "n": "Spiced Wolf Meat"
+     },
+     {
+      "id": 1537,
+      "n": "Roasted Boar Meat"
+     },
+     {
+      "id": 4353,
+      "n": "Brilliant Smallfish"
+     },
+     {
+      "id": 4786,
+      "n": "Herb Baked Egg"
+     },
+     {
+      "id": 52640,
+      "n": "Basic Campfire"
+     }
+    ],
+    "fishing": [
+     {
+      "id": 4344,
+      "n": "Fishing"
+     }
+    ]
+   },
+   "source": "blizzard-profile"
+  },
+  {
+   "id": "frennzy-lightbane",
+   "name": "Frennzy",
+   "surname": "Lightbane",
+   "faction": "horde",
+   "level": 40,
+   "cls": "Paladin",
+   "professions": {
+    "mining": {
+     "rank": 201,
+     "max": 225
+    },
+    "blacksmithing": {
+     "rank": 185,
+     "max": 225
+    },
+    "cooking": {
+     "rank": 225,
+     "max": 300
+    },
+    "fishing": {
+     "rank": 32,
+     "max": 75
+    },
+    "firstaid": {
+     "rank": 143,
+     "max": 225
+    }
+   },
+   "knownApi": {
+    "mining": [
+     {
+      "id": 1846,
+      "n": "Smelt Gold"
+     },
+     {
+      "id": 1847,
+      "n": "Smelt Iron"
+     },
+     {
+      "id": 1848,
+      "n": "Smelt Tin"
+     },
+     {
+      "id": 1570,
+      "n": "Mining"
+     },
+     {
+      "id": 1599,
+      "n": "Smelt Silver"
+     },
+     {
+      "id": 1600,
+      "n": "Smelt Bronze"
+     },
+     {
+      "id": 2036,
+      "n": "Mining"
+     },
+     {
+      "id": 2037,
+      "n": "Smelt Steel"
+     },
+     {
+      "id": 3324,
+      "n": "Smelt Copper"
+     },
+     {
+      "id": 5387,
+      "n": "Smelt Mithril"
+     },
+     {
+      "id": 52643,
+      "n": "Lodestone"
+     }
+    ],
+    "blacksmithing": [
+     {
+      "id": 1993,
+      "n": "Green Iron Bracers"
+     },
+     {
+      "id": 1994,
+      "n": "Green Iron Helm"
+     },
+     {
+      "id": 1998,
+      "n": "Green Iron Leggings"
+     },
+     {
+      "id": 7836,
+      "n": "Golden Rod"
+     },
+     {
+      "id": 7837,
+      "n": "Truesilver Rod"
+     },
+     {
+      "id": 5306,
+      "n": "Barbaric Iron Shoulders"
+     },
+     {
+      "id": 1798,
+      "n": "Rough Weightstone"
+     },
+     {
+      "id": 1799,
+      "n": "Heavy Weightstone"
+     },
+     {
+      "id": 1800,
+      "n": "Coarse Weightstone"
+     },
+     {
+      "id": 1856,
+      "n": "Rough Grinding Stone"
+     },
+     {
+      "id": 1858,
+      "n": "Runed Copper Gauntlets"
+     },
+     {
+      "id": 1859,
+      "n": "Runed Copper Pants"
+     },
+     {
+      "id": 1861,
+      "n": "Coarse Grinding Stone"
+     },
+     {
+      "id": 1868,
+      "n": "Heavy Grinding Stone"
+     },
+     {
+      "id": 6636,
+      "n": "Rough Copper Vest"
+     },
+     {
+      "id": 1631,
+      "n": "Rough Sharpening Stone"
+     },
+     {
+      "id": 1633,
+      "n": "Copper Chain Pants"
+     },
+     {
+      "id": 1634,
+      "n": "Copper Bracers"
+     },
+     {
+      "id": 1636,
+      "n": "Coarse Sharpening Stone"
+     },
+     {
+      "id": 1637,
+      "n": "Runed Copper Belt"
+     },
+     {
+      "id": 1639,
+      "n": "Rough Bronze Leggings"
+     },
+     {
+      "id": 1640,
+      "n": "Rough Bronze Cuirass"
+     },
+     {
+      "id": 1642,
+      "n": "Patterned Bronze Bracers"
+     },
+     {
+      "id": 1644,
+      "n": "Heavy Sharpening Stone"
+     },
+     {
+      "id": 4847,
+      "n": "Iron Buckle"
+     },
+     {
+      "id": 4389,
+      "n": "Rough Bronze Boots"
+     },
+     {
+      "id": 4390,
+      "n": "Silver Rod"
+     },
+     {
+      "id": 11183,
+      "n": "Silver Skeleton Key"
+     },
+     {
+      "id": 11185,
+      "n": "Truesilver Skeleton Key"
+     },
+     {
+      "id": 5307,
+      "n": "Barbaric Iron Breastplate"
+     },
+     {
+      "id": 5312,
+      "n": "Solid Sharpening Stone"
+     },
+     {
+      "id": 5313,
+      "n": "Solid Weightstone"
+     },
+     {
+      "id": 5339,
+      "n": "Bronze Warhammer"
+     },
+     {
+      "id": 5340,
+      "n": "Bronze Greatsword"
+     },
+     {
+      "id": 5341,
+      "n": "Bronze Battle Axe"
+     },
+     {
+      "id": 4208,
+      "n": "Iron Counterweight"
+     },
+     {
+      "id": 4285,
+      "n": "Heavy Copper Maul"
+     },
+     {
+      "id": 52645,
+      "n": "Sharpening Wheel"
+     },
+     {
+      "id": 54692,
+      "n": "Gemmed Copper Boots"
+     },
+     {
+      "id": 54707,
+      "n": "Protector's Chain Leggings"
+     },
+     {
+      "id": 54732,
+      "n": "Protector's Silvered Chain Shirt"
+     },
+     {
+      "id": 54744,
+      "n": "Crusader's Silvered Chain Helm"
+     },
+     {
+      "id": 54212,
+      "n": "Copper Rod"
+     }
+    ],
+    "cooking": [
+     {
+      "id": 1902,
+      "n": "Hot Lion Chops"
+     },
+     {
+      "id": 1904,
+      "n": "Soothing Turtle Bisque"
+     },
+     {
+      "id": 11873,
+      "n": "Mithril Headed Trout"
+     },
+     {
+      "id": 1535,
+      "n": "Charred Wolf Meat"
+     },
+     {
+      "id": 1536,
+      "n": "Spiced Wolf Meat"
+     },
+     {
+      "id": 1537,
+      "n": "Roasted Boar Meat"
+     },
+     {
+      "id": 1545,
+      "n": "Dry Pork Ribs"
+     },
+     {
+      "id": 10244,
+      "n": "Spotted Yellowtail"
+     },
+     {
+      "id": 4353,
+      "n": "Brilliant Smallfish"
+     },
+     {
+      "id": 4355,
+      "n": "Longjaw Mud Snapper"
+     },
+     {
+      "id": 4359,
+      "n": "Bristle Whisker Catfish"
+     },
+     {
+      "id": 4391,
+      "n": "Rainbow Fin Albacore"
+     },
+     {
+      "id": 3963,
+      "n": "Goblin Deviled Clams"
+     },
+     {
+      "id": 3964,
+      "n": "Boiled Clams"
+     },
+     {
+      "id": 4786,
+      "n": "Herb Baked Egg"
+     },
+     {
+      "id": 52640,
+      "n": "Basic Campfire"
+     },
+     {
+      "id": 54502,
+      "n": "Twice-Spiced Raptor Slice"
+     }
+    ],
+    "fishing": [
+     {
+      "id": 4344,
+      "n": "Fishing"
+     }
+    ],
+    "firstaid": [
+     {
+      "id": 1838,
+      "n": "Linen Bandage"
+     },
+     {
+      "id": 1839,
+      "n": "Heavy Linen Bandage"
+     },
+     {
+      "id": 1840,
+      "n": "Wool Bandage"
+     },
+     {
+      "id": 1841,
+      "n": "Heavy Wool Bandage"
+     },
+     {
+      "id": 54192,
+      "n": "Lesser Healing Potion"
+     },
+     {
+      "id": 55743,
+      "n": "Woolen Tourniquet"
+     }
+    ]
+   },
+   "source": "blizzard-profile"
+  }
+ ]
+}
